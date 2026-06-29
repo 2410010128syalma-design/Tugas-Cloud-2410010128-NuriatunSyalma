@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil Mahasiswa</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .card{
+            width: 600px;
+            margin: 40px auto;
+            /* SEKARANG KARTU SUDAH DIUBAH MENJADI PUTIH MURNI */
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            /* Garis tepi tipis warna pink lembut */
+            border: 2px solid #ffe6eb;
+        }
+
+        img{
+            width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+        }
+
+        h1{
+            text-align: center;
+            /* TULISAN JUDUL DIUBAH MENJADI WARNA PINK SEPERTI LATAR SEBELUMNYA */
+            color: #d81b60;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        table{
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+            background: #ffffff; 
+            border: 2px solid #ffccd5; 
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border: 2px solid #ffccd5; 
+            text-align: left;
+            font-size: 15px;
+            /* SEMUA TULISAN DI DALAM TABEL DISET MENJADI HITAM */
+            color: #000000;
+        }
+
+        td:first-child {
+            /* Kolom kiri tetap tebal/bold, tapi warnanya HITAM */
+            font-weight: bold;
+            color: #000000; 
+            width: 30%;
+            background-color: #fff0f3; /* Latar belakang kolom label tetap pink sangat soft */
+        }
+
+        td:last-child {
+            /* Kolom isi informasi dipastikan berwarna HITAM */
+            color: #000000;
+        }
+
+        tr:nth-child(even) td:last-child {
+            background-color: #fffbfc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <img src="/foto.jpg">
+
+    <h1>Profil Mahasiswa</h1>
+
+    <table>
+        <tr>
+            <td>Nama</td>
+            <td><%= nama %></td>
+        </tr>
+
+        <tr>
+            <td>NPM</td>
+            <td><%= npm %></td>
+        </tr>
+
+        <tr>
+            <td>Program Studi</td>
+            <td><%= prodi %></td>
+        </tr>
+
+        <tr>
+            <td>Fakultas</td>
+            <td><%= fakultas %></td>
+        </tr>
+
+        <tr>
+            <td>Universitas</td>
+            <td><%= universitas %></td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><%= email %></td>
+        </tr>
+
+        <tr>
+            <td>Hobi</td>
+            <td><%= hobi %></td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
